@@ -1,105 +1,78 @@
-# 🚀 Project-12 (AI Interview Assistant)
+# AI Interview Assistant
 
-An AI-powered Interview Assistant designed to help users prepare for technical interviews through interactive practice, real-time feedback, and structured learning.
+AI Interview Assistant is a full-stack web application that helps candidates prepare for technical interviews. Users can upload a resume, generate interview questions with AI, and practice through a guided interview workflow.
 
----
+## Features
 
-## 📌 Features
+- Resume upload and parsing
+- AI-generated interview questions
+- Candidate authentication flow
+- Interview practice pages
+- Result and history views
+- React frontend with a Node.js and Express backend
+- MongoDB database integration
 
-* 💬 Interactive interview simulation
-* 🧠 AI-based question generation
-* 📊 Performance tracking (future scope)
-* 🌐 Full-stack application (client + server)
-* ⚡ Fast and responsive UI
+## Tech Stack
 
----
+- Frontend: React, Vite, Tailwind CSS, React Router, Axios
+- Backend: Node.js, Express.js, MongoDB, Mongoose
+- AI: Groq SDK
+- Other tools: Multer, pdf-parse, dotenv
 
-## 🏗️ Project Structure
+## Project Structure
 
-```
-Project-12/
-│
-├── client/        # Frontend (React.js)
-├── server/        # Backend (Node.js / Express)
-├── .gitignore
-└── README.md
-```
-
----
-
-## ⚙️ Tech Stack
-
-* **Frontend:** React.js
-* **Backend:** Node.js, Express.js
-* **Database:** (Add if used — MongoDB / MySQL)
-* **Tools:** Git, GitHub
-
----
-
-## 🛠️ Installation & Setup
-
-### 1️⃣ Clone the Repository
-
-```bash
-git clone https://github.com/Shashank-511/Project-12.git
-cd Project-12
+```text
+AI-Interview-Assistant/
+  client/     Frontend React application
+  server/     Backend Express API
+  README.md
+  .gitignore
 ```
 
----
+## Getting Started
 
-### 2️⃣ Setup Backend (Server)
+### Prerequisites
+
+- Node.js
+- npm
+- MongoDB connection string
+- Groq API key
+
+### Backend Setup
 
 ```bash
 cd server
 npm install
+cp .env.example .env
 npm start
 ```
 
-👉 Server runs at:
+Update `server/.env` with your local values:
 
+```env
+PORT=5001
+MONGO_URI=your_mongodb_connection_string
+GROQ_API_KEY=your_groq_api_key
 ```
-http://localhost:5000
-```
 
----
-
-### 3️⃣ Setup Frontend (Client)
-
-Open a new terminal:
+### Frontend Setup
 
 ```bash
 cd client
 npm install
-npm start
+npm run dev
 ```
 
-👉 Client runs at:
+## Environment Variables
 
-```
-http://localhost:3000
-```
+The backend uses:
 
----
+- `PORT`: Port for the Express server
+- `MONGO_URI`: MongoDB connection string
+- `GROQ_API_KEY`: API key for Groq AI services
 
-## 🔗 API Configuration
+Do not commit the real `.env` file. Use `.env.example` as the template.
 
-Ensure frontend connects to backend:
+## Repository
 
-Example:
-
-```javascript
-http://localhost:5000/api
-```
-
----
-
----
-
-## 🚀 Future Improvements
-
-* 🎯 Add authentication (Login/Signup)
-* 📈 Detailed performance analytics
-* 🤖 Advanced AI interview feedback
-* 🌍 Deploy application (Render / Vercel)
-
-
+GitHub: https://github.com/ashish9691/AI-Interview-Assistant
